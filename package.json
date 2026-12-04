@@ -5,7 +5,8 @@
   "description": "MCP server for Brazilian public procurement data (PNCP + Receita Federal). Maintained by Licinexus.",
   "type": "module",
   "bin": {
-    "licinexus-mcp": "./dist/index.js"
+    "licinexus-mcp": "./dist/index.js",
+    "licinexus-mcp-http": "./dist/http.js"
   },
   "main": "./dist/index.js",
   "types": "./dist/index.d.ts",
@@ -17,7 +18,9 @@
   "scripts": {
     "build": "tsc",
     "dev": "tsx src/index.ts",
+    "dev:http": "tsx src/http.ts",
     "start": "node dist/index.js",
+    "start:http": "node dist/http.js",
     "lint": "eslint src tests",
     "format": "prettier --write \"src/**/*.ts\" \"tests/**/*.ts\"",
     "format:check": "prettier --check \"src/**/*.ts\" \"tests/**/*.ts\"",
